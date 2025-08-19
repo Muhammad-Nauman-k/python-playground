@@ -5,6 +5,8 @@ from scoreboard_file import ScoreBoard
 import time
 
 
+import utils.transport
+import utils.session
 #-------- Screen Setup -------------
 screen = Screen()
 screen.setup(width=800,height=600)
